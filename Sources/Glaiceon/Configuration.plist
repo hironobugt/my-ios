@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Development</key>
+    <dict>
+        <key>APIBaseURL</key>
+        <string>https://xm2tp4qdul.execute-api.ap-northeast-1.amazonaws.com/dev</string>
+        <key>StripePublishableKey</key>
+        <string>pk_test_your_development_key</string>
+    </dict>
+    <key>Production</key>
+    <dict>
+        <key>APIBaseURL</key>
+        <string>https://your-production-api.amazonaws.com/prod</string>
+        <key>StripePublishableKey</key>
+        <string>pk_live_your_production_key</string>
+    </dict>
+</dict>
+</plist>

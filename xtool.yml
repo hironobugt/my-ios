@@ -1,0 +1,4 @@
+version: 1
+bundleID: com.example.Glaiceon
+teamID: SF6MK36RR4  # Replace with your Apple Developer Team ID
+signingCertificate: "iPhone Developer"  # Or your specific certificate name
